@@ -2,7 +2,7 @@
 
 #### Atuo como Desenvolvedor Java especializado na evolução e resiliência de arquiteturas distribuídas, com foco no desenho de microsserviços e BFFs para ambientes transacionais de alta disponibilidade no setor bancário. 
 
-#### Experiência sólida na concepção de novos serviços do zero — aplicando arquitetura em camadas e Programação Orientada a Aspectos (AOP) —, além de atuação direta em migrações de core bancário (Pix, TED, boletos e DDA) e na implementação de motores de antifraude em tempo real. Ponto focal técnico no time, combinando qualidade de código (Clean Code, JUnit, SonarQube), suporte Nível 3 em produção e práticas de DevOps.
+#### Experiência sólida na concepção de novos serviços do zero — aplicando arquitetura em camadas e Programação Orientada a Aspectos (AOP) —, além de atuação direta em migrações de core bancário (Pix, TED, boletos e DDA) e na implementação de motores antifraude em tempo real. Ponto focal técnico no time, combinando qualidade de código (Clean Code, JUnit, SonarQube), suporte Nível 3 em produção e práticas de DevOps.
 
 ---
 
@@ -20,7 +20,7 @@ Minha expertise principal reside no **desenvolvimento Back-end com Java**, com f
 * **Java** (versões 8, 11, 17, 21 e 25)
 * **Ecossistema Spring** (Spring Framework, Spring Boot, Spring MVC, Spring WebFlux, Spring Data, Spring Cloud)
 * **Arquitetura & Padrões**: Microsserviços, BFF (Backend For Frontend), Arquitetura em Camadas, AOP (AspectJ), Event-Driven Architecture, Design Patterns, SOLID, Clean Code e RESTful APIs (Swagger)
-* **Domínio Bancário & Integrações**: Parametrização e fluxos de Pix, TED, Boletos e DDA (emissão, instrução e baixa), além de integração com sistemas Antifraude em Tempo Real
+* **Domínio Bancário & Integrações**: Parametrização e fluxos de Pix, TED, Boletos e DDA (emissão, instrução e baixa), além de integração com sistemas antifraude em tempo real
 * **J2EE/Jakarta EE** (manutenção e modernização de legado) e estudos com **Quarkus Framework**
 * **Mensageria & Comunicação**: Apache Kafka e RabbitMQ
 * **Bancos de Dados**: PostgreSQL, MongoDB, Oracle, MySQL, Redis, Spring Data JPA, Hibernate, JDBC e MyBatis
@@ -55,12 +55,10 @@ Para mais detalhes sobre meus projetos e experiência, visite:
 
 ---
 
-### ⚡ Github Stats</b></summary>
+### ⚡ GitHub Stats
 
 <div align="left">
-  
-<img height="180em" src="https://github-readme-stats-six-ruddy-25.vercel.app/api/top-langs/?username=GabryelBoeira&show_icons=true&hide_border=true&layout=compact&langs_count=8&theme=default&cache_seconds=1800" />
-<img height="180em" src="https://github-readme-stats-six-ruddy-25.vercel.app/api?username=GabryelBoeira&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=default&cache_seconds=1800" />
-<img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=GabryelBoeira&theme=default&cache_seconds=1800" />
-
+  <img height="180em" src="https://github-readme-stats-six-ruddy-25.vercel.app/api/top-langs/?username=GabryelBoeira&show_icons=true&hide_border=true&layout=compact&langs_count=8&theme=default&cache_seconds=1800" />
+  <img height="180em" src="https://github-readme-stats-six-ruddy-25.vercel.app/api?username=GabryelBoeira&show_icons=true&hide_border=true&count_private=true&include_all_commits=true&theme=default&cache_seconds=1800" />
+  <img height="180em" src="https://github-readme-streak-stats.herokuapp.com/?user=GabryelBoeira&theme=default&cache_seconds=1800" />
 </div>
